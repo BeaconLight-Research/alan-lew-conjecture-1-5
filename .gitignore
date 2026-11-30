@@ -1,0 +1,17 @@
+# Lean / Lake build artifacts
+lean/.lake/
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+
+# Python / C++ build artifacts
+__pycache__/
+*.pyc
+*.o
+*.out
+.DS_Store

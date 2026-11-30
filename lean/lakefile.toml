@@ -1,0 +1,59 @@
+name = "LewConjecture15"
+defaultTargets = ["LewConjecture15"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "LewConjecture15"
+roots = [
+  "Base10",
+  "LewBounds",
+  "LewClosure",
+  "LewCodimensionFour",
+  "LewCoface",
+  "LewCofaceTrimming",
+  "LewComplement",
+  "LewCone",
+  "LewContacts",
+  "LewDeletion",
+  "LewDenseCliques",
+  "LewDensity",
+  "LewDiagonalBlocks",
+  "LewFacetDeletion",
+  "LewFan",
+  "LewFanArithmetic",
+  "LewFanCount",
+  "LewFourResidual",
+  "LewFractionalCoface",
+  "LewGraphDiagonal",
+  "LewKyFan",
+  "LewProjector",
+  "LewRankCutoff",
+  "LewRelabel",
+  "LewRemainingEndpoints",
+  "LewRookWalks",
+  "LewShifted",
+  "LewSmallSupport",
+  "LewSpectrum",
+  "LewTetraContacts",
+  "LewTriangleBounds",
+  "LewTrimmedSpectrum",
+  "LewUniversalCutoff",
+  "LewWeightedCutoff",
+  "LewWeightedDiagonal",
+  "LewMain",
+  "LewLowRanks",
+  "LewSignedContact",
+  "LewRidgeDiagonal",
+  "LewVertexDiagonal",
+  "LewGraphExtension",
+  "LewWeightCap",
+  "LewVertexLink",
+  "Challenge.Basic"
+]

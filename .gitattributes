@@ -1,0 +1,4 @@
+*.tex linguist-vendored
+*.tex linguist-generated
+*.tex linguist-documentation
+*.pdf binary

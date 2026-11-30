@@ -1,0 +1,5 @@
+**[SUB-PORTION ONLY]** Lew’s inequality holds for every dimension \(r\ge2\) and every codimension whenever **\(k\ge5{,}200\)**. It also holds whenever **\(k\ge\lceil37\sqrt{c+1}\rceil\)**. The unrestricted floor is **18.46 times lower** than distance-2’s 96,000. The new proof covers ranks 5,200–8,299 and uses prior-stage from 8,300 onward. [Full report](./REPORT.md)
+
+The exact replay shows that distance-2’s arithmetic still passes at **95,999**. At **95,000**, all ten exterior cutoffs leave a specific missed-facet interval uncertified. The new estimate reduces the crossing charge by tracking how much of the projector lies on the graph pages that actually meet the exterior.
+
+All four integer-only Python and C++17 verifiers **exited zero**. The C++ builds used `-O2 -fsanitize=undefined`, and the complete outputs matched byte for byte. The uniform floors of 2,000 and 500 and the coefficients 25 and 15 remain unproved here. [Replay script](./replay.sh) · [Matched output](./verification.txt)
