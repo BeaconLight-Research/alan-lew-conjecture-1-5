@@ -1,0 +1,287 @@
+rank-5 vertex omission verifier for q = 3, 4 exterior facets, charges in 1/256 units
+control k=4 (receipt comparison, singleton and adjacent pair)
+k4 d=5 single 584 381 230 144 adjacent 1158 791 513 343 MATCH
+k4 d=6 single 597 401 256 167 adjacent 1190 834 565 386 MATCH
+k4 d=7 single 612 422 277 187 adjacent 1229 878 606 424 MATCH
+k4 d=8 single 627 441 301 208 adjacent 1262 916 650 465 MATCH
+k4 d=9 single 642 460 320 226 adjacent 1297 956 688 499 MATCH
+geometry census (ridge-connected facet systems up to relabelling)
+q=2 connected geometries 1
+q=3 connected geometries 3
+q=4 connected geometries 10
+engine cross-checks
+engine vs closed forms k=5 d=6 cases 114 mismatches 0
+engine vs closed forms k=5 d=7 cases 145 mismatches 0
+compact vs explicit chain q=2 d=6 geometries 1 cases 6 mismatches 0
+compact vs explicit chain q=2 d=7 geometries 1 cases 6 mismatches 0
+compact vs explicit chain q=3 d=6 geometries 3 cases 18 mismatches 0
+compact vs explicit chain q=3 d=7 geometries 3 cases 18 mismatches 0
+compact vs explicit chain q=4 d=6 geometries 10 cases 60 mismatches 0
+compact vs explicit chain q=4 d=7 geometries 10 cases 60 mismatches 0
+brute force vs branch and bound q=3 d=5 geom 0 n0=4 max 1954 1381 916 594 395 AGREE
+brute force vs branch and bound q=3 d=5 geom 1 n0=4 max 1827 1272 839 562 388 AGREE
+brute force vs branch and bound q=3 d=5 geom 2 n0=5 max 1834 1293 890 612 432 AGREE
+brute force vs branch and bound q=3 d=6 geom 0 n0=5 max 1986 1419 975 654 445 AGREE
+brute force vs branch and bound q=3 d=6 geom 1 n0=5 max 1868 1327 910 625 440 AGREE
+brute force vs branch and bound q=3 d=6 geom 2 n0=6 max 1878 1346 954 674 481 AGREE
+brute force vs branch and bound q=4 d=4 geom 0 n0=2 max 2644 1870 1245 768 477 AGREE
+brute force vs branch and bound q=4 d=4 geom 5 n0=3 max 2431 1714 1173 776 517 AGREE
+brute force vs branch and bound q=4 d=4 geom 6 n0=3 max 2202 1564 1089 753 527 AGREE
+brute force vs branch and bound q=4 d=4 geom 7 n0=3 max 2410 1662 1103 724 485 AGREE
+brute force vs branch and bound q=4 d=4 geom 8 n0=3 max 2378 1630 1060 683 452 AGREE
+brute force vs branch and bound q=4 d=4 geom 9 n0=4 max 2209 1615 1195 880 647 AGREE
+k5 d=6 single 671 459 292 183 122 adjacent 1299 909 607 402 276
+k5 d=7 single 676 473 309 201 139 adjacent 1320 942 643 438 310
+k5 d=8 single 685 485 328 221 156 adjacent 1343 971 681 478 344
+k5 d=9 single 693 500 345 238 172 adjacent 1368 1005 716 510 376
+k5 d=10 single 704 512 363 256 188 adjacent 1393 1034 752 547 407
+k5 d=11 single 714 528 379 272 202 adjacent 1418 1068 785 578 436
+k5 d=12 single 725 542 395 290 218 adjacent 1445 1096 818 612 467
+k5 d=13 single 736 557 411 305 232 adjacent 1469 1128 851 643 494
+budget q=1 2816 1792 1024 512 256
+budget q=2 3072 2048 1280 768 512
+budget q=3 3328 2304 1536 1024 768
+budget q=4 3584 2560 1792 1280 1024
+q=3 components: connected triples, budget q=3, e = tight integer bound on E
+q3 d=6 geom 2 n0=6 adj=3 e=d+3 bitreps=2 nodes=6 PASS
+q3 d=6 geom 1 n0=5 adj=2 e=d+3 bitreps=10 nodes=10 PASS
+q3 d=6 geom 0 n0=5 adj=3 e=d+2 bitreps=4 nodes=8 PASS
+q3 d=6 triples PASS products PASS => q=3 EXCLUDED
+q3 d=7 geom 2 n0=7 adj=3 e=d+3 bitreps=2 nodes=12 PASS
+q3 d=7 geom 1 n0=6 adj=2 e=d+3 bitreps=10 nodes=16 PASS
+q3 d=7 geom 0 n0=6 adj=3 e=d+2 bitreps=4 nodes=10 PASS
+q3 d=7 triples PASS products PASS => q=3 EXCLUDED
+q3 d=8 geom 2 n0=8 adj=3 e=d+3 bitreps=2 nodes=16 PASS
+q3 d=8 geom 1 n0=7 adj=2 e=d+3 bitreps=10 nodes=24 PASS
+q3 d=8 geom 0 n0=7 adj=3 e=d+2 bitreps=4 nodes=20 PASS
+q3 d=8 triples PASS products PASS => q=3 EXCLUDED
+q3 d=9 geom 2 n0=9 adj=3 e=d+3 bitreps=2 nodes=38 PASS
+q3 d=9 geom 1 n0=8 adj=2 e=d+3 bitreps=10 nodes=56 PASS
+q3 d=9 geom 0 n0=8 adj=3 e=d+2 bitreps=4 nodes=36 PASS
+q3 d=9 triples PASS products PASS => q=3 EXCLUDED
+q3 d=10 geom 2 n0=10 adj=3 e=d+3 bitreps=2 nodes=72 PASS
+q3 d=10 geom 1 n0=9 adj=2 e=d+3 bitreps=10 nodes=132 PASS
+q3 d=10 geom 0 n0=9 adj=3 e=d+2 bitreps=4 nodes=84 PASS
+q3 d=10 triples PASS products PASS => q=3 EXCLUDED
+q3 d=11 geom 2 n0=11 adj=3 e=d+3 bitreps=2 nodes=160 PASS
+q3 d=11 geom 1 n0=10 adj=2 e=d+3 bitreps=10 nodes=386 PASS
+q3 d=11 geom 0 n0=10 adj=3 e=d+2 bitreps=4 nodes=212 PASS
+q3 d=11 triples PASS products PASS => q=3 EXCLUDED
+q3 d=12 geom 2 n0=12 adj=3 e=d+3 bitreps=2 nodes=1010 PASS
+q3 d=12 geom 1 n0=11 adj=2 e=d+3 bitreps=10 nodes=1084 PASS
+q3 d=12 geom 0 n0=11 adj=3 e=d+2 bitreps=4 nodes=584 PASS
+q3 d=12 triples PASS products PASS => q=3 EXCLUDED
+q3 d=13 geom 2 n0=13 adj=3 e=d+3 bitreps=2 nodes=95 FAIL
+  witness bits 0 m 9 9 9 overlaps 9 9 9
+  witness slopes j4:769>768 explicit-chain CONFIRMED
+q3 d=13 triples FAIL products PASS => q=3 NOT EXCLUDED
+q=4 components: connected quadruples (budget q=4) and triples with a singleton (budget q=4 minus singleton), e = tight integer bound on E
+q4 d=6 geom 9 n0=6 adj=6 e=d+4 bitreps=2 nodes=60 PASS
+q4 d=6 geom 8 n0=5 adj=3 e=d+3 bitreps=20 nodes=30 PASS
+q4 d=6 geom 7 n0=5 adj=4 e=d+3 bitreps=6 nodes=26 PASS
+q4 d=6 geom 6 n0=5 adj=4 e=d+4 bitreps=24 nodes=128 PASS
+q4 d=6 geom 5 n0=5 adj=5 e=d+3 bitreps=12 nodes=132 PASS
+q4 d=6 geom 4 n0=4 adj=3 e=d+3 bitreps=272 nodes=274 PASS
+q4 d=6 geom 3 n0=4 adj=3 e=d+3 bitreps=272 nodes=274 PASS
+q4 d=6 geom 2 n0=4 adj=3 e=d+3 bitreps=104 nodes=104 PASS
+q4 d=6 geom 1 n0=4 adj=4 e=d+3 bitreps=144 nodes=256 PASS
+q4 d=6 geom 0 n0=4 adj=6 e=d+2 bitreps=11 nodes=51 PASS
+q4 d=6 triple+singleton budgets 2913 2101 1500 1097 902
+q4t d=6 geom 2 n0=6 adj=3 e=d+3 bitreps=2 nodes=4 PASS
+q4t d=6 geom 1 n0=5 adj=2 e=d+3 bitreps=10 nodes=10 PASS
+q4t d=6 geom 0 n0=5 adj=3 e=d+2 bitreps=4 nodes=6 PASS
+q4 d=6 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+q4 d=7 geom 9 n0=7 adj=6 e=d+4 bitreps=2 nodes=102 PASS
+q4 d=7 geom 8 n0=6 adj=3 e=d+3 bitreps=20 nodes=60 PASS
+q4 d=7 geom 7 n0=6 adj=4 e=d+3 bitreps=6 nodes=54 PASS
+q4 d=7 geom 6 n0=6 adj=4 e=d+4 bitreps=24 nodes=292 PASS
+q4 d=7 geom 5 n0=6 adj=5 e=d+3 bitreps=12 nodes=328 PASS
+q4 d=7 geom 4 n0=5 adj=3 e=d+3 bitreps=272 nodes=594 PASS
+q4 d=7 geom 3 n0=5 adj=3 e=d+3 bitreps=272 nodes=594 PASS
+q4 d=7 geom 2 n0=5 adj=3 e=d+3 bitreps=104 nodes=186 PASS
+q4 d=7 geom 1 n0=5 adj=4 e=d+3 bitreps=144 nodes=724 PASS
+q4 d=7 geom 0 n0=5 adj=6 e=d+2 bitreps=11 nodes=149 PASS
+q4 d=7 triple+singleton budgets 2908 2087 1483 1079 885
+q4t d=7 geom 2 n0=7 adj=3 e=d+3 bitreps=2 nodes=6 PASS
+q4t d=7 geom 1 n0=6 adj=2 e=d+3 bitreps=10 nodes=10 PASS
+q4t d=7 geom 0 n0=6 adj=3 e=d+2 bitreps=4 nodes=10 PASS
+q4 d=7 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+q4 d=8 geom 9 n0=8 adj=6 e=d+4 bitreps=2 nodes=220 PASS
+q4 d=8 geom 8 n0=7 adj=3 e=d+3 bitreps=20 nodes=226 PASS
+q4 d=8 geom 7 n0=7 adj=4 e=d+3 bitreps=6 nodes=200 PASS
+q4 d=8 geom 6 n0=7 adj=4 e=d+4 bitreps=24 nodes=1026 PASS
+q4 d=8 geom 5 n0=7 adj=5 e=d+3 bitreps=12 nodes=872 PASS
+q4 d=8 geom 4 n0=6 adj=3 e=d+3 bitreps=272 nodes=1086 PASS
+q4 d=8 geom 3 n0=6 adj=3 e=d+3 bitreps=272 nodes=1088 PASS
+q4 d=8 geom 2 n0=6 adj=3 e=d+3 bitreps=104 nodes=344 PASS
+q4 d=8 geom 1 n0=6 adj=4 e=d+3 bitreps=144 nodes=1790 PASS
+q4 d=8 geom 0 n0=6 adj=6 e=d+2 bitreps=11 nodes=459 PASS
+q4 d=8 triple+singleton budgets 2899 2075 1464 1059 868
+q4t d=8 geom 2 n0=8 adj=3 e=d+3 bitreps=2 nodes=10 PASS
+q4t d=8 geom 1 n0=7 adj=2 e=d+3 bitreps=10 nodes=18 PASS
+q4t d=8 geom 0 n0=7 adj=3 e=d+2 bitreps=4 nodes=12 PASS
+q4 d=8 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+q4 d=9 geom 9 n0=9 adj=6 e=d+4 bitreps=2 nodes=1360 PASS
+q4 d=9 geom 8 n0=8 adj=3 e=d+3 bitreps=20 nodes=584 PASS
+q4 d=9 geom 7 n0=8 adj=4 e=d+3 bitreps=6 nodes=478 PASS
+q4 d=9 geom 6 n0=8 adj=4 e=d+4 bitreps=24 nodes=2554 PASS
+q4 d=9 geom 5 n0=8 adj=5 e=d+3 bitreps=12 nodes=2302 PASS
+q4 d=9 geom 4 n0=7 adj=3 e=d+3 bitreps=272 nodes=5226 PASS
+q4 d=9 geom 3 n0=7 adj=3 e=d+3 bitreps=272 nodes=5224 PASS
+q4 d=9 geom 2 n0=7 adj=3 e=d+3 bitreps=104 nodes=1694 PASS
+q4 d=9 geom 1 n0=7 adj=4 e=d+3 bitreps=144 nodes=7306 PASS
+q4 d=9 geom 0 n0=7 adj=6 e=d+2 bitreps=11 nodes=1191 PASS
+q4 d=9 triple+singleton budgets 2891 2060 1447 1042 852
+q4t d=9 geom 2 n0=9 adj=3 e=d+3 bitreps=2 nodes=26 PASS
+q4t d=9 geom 1 n0=8 adj=2 e=d+3 bitreps=10 nodes=34 PASS
+q4t d=9 geom 0 n0=8 adj=3 e=d+2 bitreps=4 nodes=24 PASS
+q4 d=9 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+q4 d=10 geom 9 n0=10 adj=6 e=d+4 bitreps=2 nodes=65416 PASS
+q4 d=10 geom 8 n0=9 adj=3 e=d+3 bitreps=20 nodes=1888 PASS
+q4 d=10 geom 7 n0=9 adj=4 e=d+3 bitreps=6 nodes=1362 PASS
+q4 d=10 geom 6 n0=9 adj=4 e=d+4 bitreps=24 nodes=8120 PASS
+q4 d=10 geom 5 n0=9 adj=5 e=d+3 bitreps=12 nodes=9284 PASS
+q4 d=10 geom 4 n0=8 adj=3 e=d+3 bitreps=272 nodes=17146 PASS
+q4 d=10 geom 3 n0=8 adj=3 e=d+3 bitreps=272 nodes=17124 PASS
+q4 d=10 geom 2 n0=8 adj=3 e=d+3 bitreps=104 nodes=5372 PASS
+q4 d=10 geom 1 n0=8 adj=4 e=d+3 bitreps=144 nodes=23052 PASS
+q4 d=10 geom 0 n0=8 adj=6 e=d+2 bitreps=11 nodes=4599 PASS
+q4 d=10 triple+singleton budgets 2880 2048 1429 1024 836
+q4t d=10 geom 2 n0=10 adj=3 e=d+3 bitreps=2 nodes=48 PASS
+q4t d=10 geom 1 n0=9 adj=2 e=d+3 bitreps=10 nodes=92 PASS
+q4t d=10 geom 0 n0=9 adj=3 e=d+2 bitreps=4 nodes=70 PASS
+q4 d=10 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+q4 d=11 geom 9 n0=11 adj=6 e=d+4 bitreps=2 nodes=20708 FAIL
+  witness bits 0 m 8 7 7 7 overlaps 7 7 7 7 7 7
+  witness slopes j3:1283>1280 explicit-chain CONFIRMED
+q4 d=11 triple+singleton budgets 2870 2032 1413 1008 822
+q4t d=11 geom 2 n0=11 adj=3 e=d+3 bitreps=2 nodes=120 PASS
+q4t d=11 geom 1 n0=10 adj=2 e=d+3 bitreps=10 nodes=314 PASS
+q4t d=11 geom 0 n0=10 adj=3 e=d+2 bitreps=4 nodes=212 PASS
+q4 d=11 quadruples FAIL triple+single PASS products PASS => q=4 NOT EXCLUDED
+q1 excluded for 6<=d<=13 (scan stops at 13)
+q2 excluded for 6<=d<=13 (scan stops at 13)
+q3 excluded for 6<=d<=12
+q4 excluded for 6<=d<=10
+every vertex misses >=4 facets (q<=3 excluded) for 6<=d<=12
+every vertex misses >=5 facets (q<=4 excluded) for 6<=d<=10
+sensitivity: cruder uniform bound e = d+q on every component
+q=3 components: connected triples, budget q=3, e = d+q uniform
+uq3 d=6 geom 2 n0=6 adj=3 e=d+3 bitreps=2 nodes=6 PASS
+uq3 d=6 geom 1 n0=5 adj=2 e=d+3 bitreps=10 nodes=10 PASS
+uq3 d=6 geom 0 n0=5 adj=3 e=d+3 bitreps=4 nodes=10 PASS
+uq3 d=6 triples PASS products PASS => q=3 EXCLUDED
+uq3 d=7 geom 2 n0=7 adj=3 e=d+3 bitreps=2 nodes=12 PASS
+uq3 d=7 geom 1 n0=6 adj=2 e=d+3 bitreps=10 nodes=16 PASS
+uq3 d=7 geom 0 n0=6 adj=3 e=d+3 bitreps=4 nodes=12 PASS
+uq3 d=7 triples PASS products PASS => q=3 EXCLUDED
+uq3 d=8 geom 2 n0=8 adj=3 e=d+3 bitreps=2 nodes=16 PASS
+uq3 d=8 geom 1 n0=7 adj=2 e=d+3 bitreps=10 nodes=24 PASS
+uq3 d=8 geom 0 n0=7 adj=3 e=d+3 bitreps=4 nodes=22 PASS
+uq3 d=8 triples PASS products PASS => q=3 EXCLUDED
+uq3 d=9 geom 2 n0=9 adj=3 e=d+3 bitreps=2 nodes=38 PASS
+uq3 d=9 geom 1 n0=8 adj=2 e=d+3 bitreps=10 nodes=56 PASS
+uq3 d=9 geom 0 n0=8 adj=3 e=d+3 bitreps=4 nodes=44 PASS
+uq3 d=9 triples PASS products PASS => q=3 EXCLUDED
+uq3 d=10 geom 2 n0=10 adj=3 e=d+3 bitreps=2 nodes=72 PASS
+uq3 d=10 geom 1 n0=9 adj=2 e=d+3 bitreps=10 nodes=132 PASS
+uq3 d=10 geom 0 n0=9 adj=3 e=d+3 bitreps=4 nodes=114 PASS
+uq3 d=10 triples PASS products PASS => q=3 EXCLUDED
+uq3 d=11 geom 2 n0=11 adj=3 e=d+3 bitreps=2 nodes=160 PASS
+uq3 d=11 geom 1 n0=10 adj=2 e=d+3 bitreps=10 nodes=386 PASS
+uq3 d=11 geom 0 n0=10 adj=3 e=d+3 bitreps=4 nodes=280 PASS
+uq3 d=11 triples PASS products PASS => q=3 EXCLUDED
+uq3 d=12 geom 2 n0=12 adj=3 e=d+3 bitreps=2 nodes=1010 PASS
+uq3 d=12 geom 1 n0=11 adj=2 e=d+3 bitreps=10 nodes=1084 PASS
+uq3 d=12 geom 0 n0=11 adj=3 e=d+3 bitreps=4 nodes=998 PASS
+uq3 d=12 triples PASS products PASS => q=3 EXCLUDED
+uq3 d=13 geom 2 n0=13 adj=3 e=d+3 bitreps=2 nodes=95 FAIL
+  witness bits 0 m 9 9 9 overlaps 9 9 9
+  witness slopes j4:769>768 explicit-chain CONFIRMED
+uq3 d=13 triples FAIL products PASS => q=3 NOT EXCLUDED
+q=4 components: connected quadruples (budget q=4) and triples with a singleton (budget q=4 minus singleton), e = d+q uniform
+uq4 d=6 geom 9 n0=6 adj=6 e=d+4 bitreps=2 nodes=60 PASS
+uq4 d=6 geom 8 n0=5 adj=3 e=d+4 bitreps=20 nodes=38 PASS
+uq4 d=6 geom 7 n0=5 adj=4 e=d+4 bitreps=6 nodes=28 PASS
+uq4 d=6 geom 6 n0=5 adj=4 e=d+4 bitreps=24 nodes=128 PASS
+uq4 d=6 geom 5 n0=5 adj=5 e=d+4 bitreps=12 nodes=170 PASS
+uq4 d=6 geom 4 n0=4 adj=3 e=d+4 bitreps=272 nodes=298 PASS
+uq4 d=6 geom 3 n0=4 adj=3 e=d+4 bitreps=272 nodes=298 PASS
+uq4 d=6 geom 2 n0=4 adj=3 e=d+4 bitreps=104 nodes=108 PASS
+uq4 d=6 geom 1 n0=4 adj=4 e=d+4 bitreps=144 nodes=280 PASS
+uq4 d=6 geom 0 n0=4 adj=6 e=d+4 bitreps=11 nodes=75 PASS
+uq4 d=6 triple+singleton budgets 2913 2101 1500 1097 902
+uq4t d=6 geom 2 n0=6 adj=3 e=d+3 bitreps=2 nodes=4 PASS
+uq4t d=6 geom 1 n0=5 adj=2 e=d+3 bitreps=10 nodes=10 PASS
+uq4t d=6 geom 0 n0=5 adj=3 e=d+3 bitreps=4 nodes=6 PASS
+uq4 d=6 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+uq4 d=7 geom 9 n0=7 adj=6 e=d+4 bitreps=2 nodes=102 PASS
+uq4 d=7 geom 8 n0=6 adj=3 e=d+4 bitreps=20 nodes=64 PASS
+uq4 d=7 geom 7 n0=6 adj=4 e=d+4 bitreps=6 nodes=68 PASS
+uq4 d=7 geom 6 n0=6 adj=4 e=d+4 bitreps=24 nodes=292 PASS
+uq4 d=7 geom 5 n0=6 adj=5 e=d+4 bitreps=12 nodes=456 PASS
+uq4 d=7 geom 4 n0=5 adj=3 e=d+4 bitreps=272 nodes=730 PASS
+uq4 d=7 geom 3 n0=5 adj=3 e=d+4 bitreps=272 nodes=728 PASS
+uq4 d=7 geom 2 n0=5 adj=3 e=d+4 bitreps=104 nodes=226 PASS
+uq4 d=7 geom 1 n0=5 adj=4 e=d+4 bitreps=144 nodes=862 PASS
+uq4 d=7 geom 0 n0=5 adj=6 e=d+4 bitreps=11 nodes=219 PASS
+uq4 d=7 triple+singleton budgets 2908 2087 1483 1079 885
+uq4t d=7 geom 2 n0=7 adj=3 e=d+3 bitreps=2 nodes=6 PASS
+uq4t d=7 geom 1 n0=6 adj=2 e=d+3 bitreps=10 nodes=10 PASS
+uq4t d=7 geom 0 n0=6 adj=3 e=d+3 bitreps=4 nodes=10 PASS
+uq4 d=7 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+uq4 d=8 geom 9 n0=8 adj=6 e=d+4 bitreps=2 nodes=220 PASS
+uq4 d=8 geom 8 n0=7 adj=3 e=d+4 bitreps=20 nodes=286 PASS
+uq4 d=8 geom 7 n0=7 adj=4 e=d+4 bitreps=6 nodes=226 PASS
+uq4 d=8 geom 6 n0=7 adj=4 e=d+4 bitreps=24 nodes=1026 PASS
+uq4 d=8 geom 5 n0=7 adj=5 e=d+4 bitreps=12 nodes=1102 PASS
+uq4 d=8 geom 4 n0=6 adj=3 e=d+4 bitreps=272 nodes=1404 PASS
+uq4 d=8 geom 3 n0=6 adj=3 e=d+4 bitreps=272 nodes=1404 PASS
+uq4 d=8 geom 2 n0=6 adj=3 e=d+4 bitreps=104 nodes=428 PASS
+uq4 d=8 geom 1 n0=6 adj=4 e=d+4 bitreps=144 nodes=2190 PASS
+uq4 d=8 geom 0 n0=6 adj=6 e=d+4 bitreps=11 nodes=781 PASS
+uq4 d=8 triple+singleton budgets 2899 2075 1464 1059 868
+uq4t d=8 geom 2 n0=8 adj=3 e=d+3 bitreps=2 nodes=10 PASS
+uq4t d=8 geom 1 n0=7 adj=2 e=d+3 bitreps=10 nodes=18 PASS
+uq4t d=8 geom 0 n0=7 adj=3 e=d+3 bitreps=4 nodes=16 PASS
+uq4 d=8 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+uq4 d=9 geom 9 n0=9 adj=6 e=d+4 bitreps=2 nodes=1360 PASS
+uq4 d=9 geom 8 n0=8 adj=3 e=d+4 bitreps=20 nodes=720 PASS
+uq4 d=9 geom 7 n0=8 adj=4 e=d+4 bitreps=6 nodes=572 PASS
+uq4 d=9 geom 6 n0=8 adj=4 e=d+4 bitreps=24 nodes=2554 PASS
+uq4 d=9 geom 5 n0=8 adj=5 e=d+4 bitreps=12 nodes=3044 PASS
+uq4 d=9 geom 4 n0=7 adj=3 e=d+4 bitreps=272 nodes=6658 PASS
+uq4 d=9 geom 3 n0=7 adj=3 e=d+4 bitreps=272 nodes=6660 PASS
+uq4 d=9 geom 2 n0=7 adj=3 e=d+4 bitreps=104 nodes=2102 PASS
+uq4 d=9 geom 1 n0=7 adj=4 e=d+4 bitreps=144 nodes=8964 PASS
+uq4 d=9 geom 0 n0=7 adj=6 e=d+4 bitreps=11 nodes=1751 PASS
+uq4 d=9 triple+singleton budgets 2891 2060 1447 1042 852
+uq4t d=9 geom 2 n0=9 adj=3 e=d+3 bitreps=2 nodes=26 PASS
+uq4t d=9 geom 1 n0=8 adj=2 e=d+3 bitreps=10 nodes=34 PASS
+uq4t d=9 geom 0 n0=8 adj=3 e=d+3 bitreps=4 nodes=30 PASS
+uq4 d=9 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+uq4 d=10 geom 9 n0=10 adj=6 e=d+4 bitreps=2 nodes=65416 PASS
+uq4 d=10 geom 8 n0=9 adj=3 e=d+4 bitreps=20 nodes=2358 PASS
+uq4 d=10 geom 7 n0=9 adj=4 e=d+4 bitreps=6 nodes=1766 PASS
+uq4 d=10 geom 6 n0=9 adj=4 e=d+4 bitreps=24 nodes=8120 PASS
+uq4 d=10 geom 5 n0=9 adj=5 e=d+4 bitreps=12 nodes=15742 PASS
+uq4 d=10 geom 4 n0=8 adj=3 e=d+4 bitreps=272 nodes=21376 PASS
+uq4 d=10 geom 3 n0=8 adj=3 e=d+4 bitreps=272 nodes=21342 PASS
+uq4 d=10 geom 2 n0=8 adj=3 e=d+4 bitreps=104 nodes=6710 PASS
+uq4 d=10 geom 1 n0=8 adj=4 e=d+4 bitreps=144 nodes=28954 PASS
+uq4 d=10 geom 0 n0=8 adj=6 e=d+4 bitreps=11 nodes=10933 PASS
+uq4 d=10 triple+singleton budgets 2880 2048 1429 1024 836
+uq4t d=10 geom 2 n0=10 adj=3 e=d+3 bitreps=2 nodes=48 PASS
+uq4t d=10 geom 1 n0=9 adj=2 e=d+3 bitreps=10 nodes=92 PASS
+uq4t d=10 geom 0 n0=9 adj=3 e=d+3 bitreps=4 nodes=86 PASS
+uq4 d=10 quadruples PASS triple+single PASS products PASS => q=4 EXCLUDED
+uq4 d=11 geom 9 n0=11 adj=6 e=d+4 bitreps=2 nodes=20708 FAIL
+  witness bits 0 m 8 7 7 7 overlaps 7 7 7 7 7 7
+  witness slopes j3:1283>1280 explicit-chain CONFIRMED
+uq4 d=11 triple+singleton budgets 2870 2032 1413 1008 822
+uq4t d=11 geom 2 n0=11 adj=3 e=d+3 bitreps=2 nodes=120 PASS
+uq4t d=11 geom 1 n0=10 adj=2 e=d+3 bitreps=10 nodes=314 PASS
+uq4t d=11 geom 0 n0=10 adj=3 e=d+3 bitreps=4 nodes=240 PASS
+uq4 d=11 quadruples FAIL triple+single PASS products PASS => q=4 NOT EXCLUDED
+uniform e: q3 excluded for 6<=d<=12, q4 excluded for 6<=d<=10
+claim q3:6..12 q4:6..10 uniform-e q3:6..12 q4:6..10 HOLDS

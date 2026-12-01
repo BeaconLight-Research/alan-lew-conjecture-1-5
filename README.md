@@ -69,6 +69,7 @@ All computational bounds use deterministic, zero-float integer/rational arithmet
 | [`certificates/top_wall_0493/`](certificates/top_wall_0493/) | Asymptotic sub-half top wall $\limsup K(r)/(r+1) \le 2009/4075 \approx 0.4930$ |
 | [`certificates/top_wall_0436/`](certificates/top_wall_0436/) | Sharpened asymptotic top wall $\le 3047601067/6986940000 \approx 0.4362$ (`verify.py` / `verify.cpp`) |
 | [`certificates/floor_5200/`](certificates/floor_5200/) | All-dimension high-rank floor $k \ge 5{,}200$ (`verify.py` / `verify.cpp`) |
+| [`certificates/k5_vertex_q34/`](certificates/k5_vertex_q34/) | Universal rank $k = 5$ vertex-omission exclusion: every vertex misses $\ge 5$ facets for $6 \le d \le 10$ and $\ge 4$ for $6 \le d \le 12$ (`verify.py` / `verify.cpp`) |
 
 ---
 
