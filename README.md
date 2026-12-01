@@ -33,6 +33,17 @@ Let $K(r)$ denote the least integer $K \ge 1$ such that the inequality holds for
 
 ---
 
+## Verification Coverage
+
+This repository is a single-paper archive with **overall coverage: `Lean 4 + Exact Verifier + LaTeX PDF`**, split transparently across two verification layers:
+
+| Component | Verification Coverage | Scope |
+|---|---|---|
+| [`lean/`](lean/) (43 modules + `Challenge/Basic.lean`) | `Lean 4 + Exact Verifier + LaTeX PDF` | Structural, spectral, and combinatorial reductions in Lean 4.33.1 (`0 sorry`, `0 admit`, `0 native_decide`, standard axioms only) |
+| [`certificates/`](certificates/) (12 certificate directories) | `Exact Verifier (Python/C++) + LaTeX PDF (No Lean 4)` | Deterministic zero-float integer/rational computational bounds, replayable Python/C++17 verifiers, and audit reports (not formalized in Lean 4) |
+
+---
+
 ## Lean 4.33.1 Formalization (`lean/`)
 
 The directory [`lean/`](lean/) contains a **Lean 4.33.1** / Mathlib library formalizing the structural, spectral, and combinatorial reductions:
@@ -113,7 +124,7 @@ alan-lew-conjecture-1-5/
 │   ├── LewMain.lean            # Main diagonal witness theorem
 │   └── *.lean                  # 42 supporting modules
 └── certificates/
-    └── ...                     # 11 exact computational certificate directories
+    └── ...                     # 12 exact computational certificate directories (No Lean 4)
 ```
 
 ## License
