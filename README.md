@@ -11,6 +11,9 @@ Formalized reductions in **Lean 4.33.1** (`0 sorry`, `0 native_decide`, standard
 
 ## Statement of Conjecture 1.5
 
+> **Disambiguation Note:** This repository targets **Alan Lew's August 2025 Conjecture 1.5** (`arXiv:2508.04209`, the higher-dimensional Brouwer partial-sum conjecture for oriented up-Laplacians).  
+> It does **not** target Alan Lew's earlier 2020 spectral-gap conjecture, which was resolved by Zhan, Huang, and Lin (*J. Combin. Theory Ser. A*, [`10.1016/j.jcta.2025.106091`](https://doi.org/10.1016/j.jcta.2025.106091)).
+
 Let $X$ be a finite simplicial complex with $f_r(X)$ facets of dimension $r \ge 1$, and let $L_{r-1}^{+}(X) = \partial_r \partial_r^{\top}$ be its $(r-1)$-dimensional oriented up-Laplacian, with eigenvalues $\lambda_1 \ge \lambda_2 \ge \dots \ge 0$. Write $S_k(L_{r-1}^{+}(X)) = \sum_{i=1}^{k} \lambda_i$ for the $k$-th partial eigenvalue sum.
 
 **Conjecture 1.5 (Alan Lew, `arXiv:2508.04209`).** For every finite simplicial complex $X$, every dimension $r \ge 2$, and every integer $k \ge 1$,
