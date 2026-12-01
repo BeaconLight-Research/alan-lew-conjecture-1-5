@@ -1,5 +1,8 @@
-DIST2 unresolved 95000 62739688 63222301 320980869 108315240 224028373
-DIST2 singleton passes 95999 33 42249
+signed restrictions 2230 3872 old first dyadic exponent 55
+quadratic low 2269 767 -3980515
+quadratic middle 47500 23 -62261
+uniform 96000 18 491093839 145838 201092311 42 57348
+PASS
 local sign masks 3360 2464 shift families 1024
 DIST2 zero-miss purchase 618142822 148005051 148005051 scale 1000000000
 smaller-target diagnostics 75204942 15549114 scale 100000000

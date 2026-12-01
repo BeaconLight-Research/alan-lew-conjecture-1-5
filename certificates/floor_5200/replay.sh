@@ -10,5 +10,5 @@ for program in prefix_gate verify; do
   PYTHONDONTWRITEBYTECODE=1 python3 "$program.py" >> "$work/python.txt"
 done
 cmp "$work/python.txt" "$work/cpp.txt"
-cp "$work/python.txt" verification.txt
+cmp "$work/python.txt" verification.txt
 cat verification.txt
