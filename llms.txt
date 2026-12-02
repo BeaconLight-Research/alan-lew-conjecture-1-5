@@ -1,0 +1,33 @@
+# Partial Eigenvalue Sums of Higher-Dimensional Up-Laplacians (Alan Lew's Conjecture 1.5)
+
+> Lean 4.33.1 formalization (43 modules, 0 sorry, standard axioms only), 12 zero-float exact-arithmetic certificate suites, and preprint addressing Alan Lew's Conjecture 1.5 (arXiv:2508.04209) on partial eigenvalue sums of simplicial up-Laplacians.
+
+## Quick Facts
+- Author: Drew Garman <dru@drewgarman.dev>
+- Repository: https://github.com/idirectships/alan-lew-conjecture-1-5
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24672171
+- MSC2020: 05E45, 05C50, 15A42, 68V20
+- Target Conjecture: S_k(L_{r-1}^+(X)) <= f_r(X) + r*k + binom(k, 2) for finite simplicial complexes X, r >= 2, k >= 1 (Alan Lew, arXiv:2508.04209).
+- Proved Unconditionally: r in {2, 3, 4, 5} (all k >= 1); universal ranks k in {1, 2, 3, 4} (all r >= 2); codimension c <= 8; uniform cutoff K(r) <= (12/7)(r+1); asymptotic cutoff limsup K(r)/(r+1) <= 3047601067/6986940000 (~0.4362); all-dimension high-rank floor k >= 5200.
+- Honest Scope Boundary: Open in general for r >= 6 and 5 <= k < 5200.
+- Formal Verification: Lean 4.33.1 + Mathlib, warningAsError=true, 0 sorry, 0 admit, 0 native_decide, axioms strictly {propext, Classical.choice, Quot.sound}.
+- One-Command Verification: `./verify.sh`
+
+## Key Files & Directories
+- `README.md`: Overview, theorem statements, certificate index, and build instructions.
+- `verify.sh`: End-to-end static audit, Lean 4 build, and exact Python certificate runner.
+- `paper/paper.pdf` and `paper/paper.tex`: Full preprint manuscript.
+- `lean/Challenge/Basic.lean`: Headline theorems and `#print axioms` audit.
+- `lean/LewMain.lean`: Main diagonal witness reduction.
+- `lean/VERIFICATION_LOG.txt`: Recorded `lake build` and kernel axiom output.
+- `certificates/`: 12 deterministic zero-float Python/C++17 exact-arithmetic certificate directories.
+- `CITATION.cff`: Machine-readable citation metadata.
+
+## Related Repositories & Contact
+- 2027 Lean 4 Preprints Hub: https://github.com/idirectships/beaconlight-lean4-preprints-2027
+- Solved Conjectures Monorepo: https://github.com/idirectships/solved-conjectures
+- Spectral Graph & Simplicial Theorems (incl. Lew §7.2 signless disproof): https://github.com/idirectships/spectral-graph-and-simplicial-theorems
+- Erdős Certified Proofs (#128, #170, #19, #610): https://github.com/idirectships/erdos-170-19-610-certified-proofs
+- General Relativity Black-Hole Theorems: https://github.com/idirectships/general-relativity-black-hole-theorems
+- Quantum Information & Discrete Geometry: https://github.com/idirectships/quantum-mub10-ame84-and-borsuk4
+- Independent Validation / Peer Review: https://github.com/idirectships/alan-lew-conjecture-1-5/issues or dru@drewgarman.dev

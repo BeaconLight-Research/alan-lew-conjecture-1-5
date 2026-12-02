@@ -130,6 +130,35 @@ alan-lew-conjecture-1-5/
     └── ...                     # 12 exact computational certificate directories (No Lean 4)
 ```
 
+## Quick Facts & Verification
+
+| Field | Value |
+|---|---|
+| **MSC2020** | `05E45` (Simplicial complexes), `05C50` (Graphs and linear algebra), `15A42` (Eigenvalue inequalities), `68V20` (Formalization of mathematics) |
+| **Target Problem** | Alan Lew, Conjecture 1.5 (`arXiv:2508.04209`): $S_k(L_{r-1}^+(X)) \le f_r(X) + rk + \binom{k}{2}$ |
+| **Established Results** | Unconditional closure for $r \in \{2,3,4,5\}$ ($K(r)=1$), universal ranks $k \in \{1,2,3,4\}$ ($\forall\,r \ge 2$), codimension $c \le 8$, uniform cutoff $K(r) \le \frac{12}{7}(r+1)$, asymptotic cutoff $\limsup K(r)/(r+1) \le \frac{3047601067}{6986940000} \approx 0.4362$, and all-dimension high-rank floor $k \ge 5{,}200$ |
+| **Scope Boundary** | The general conjecture remains **open** for dimensions $r \ge 6$ and intermediate ranks $5 \le k < 5{,}200$ |
+| **Formal & Exact Verification** | Lean 4.33.1 + Mathlib (`43` modules + `Challenge/Basic.lean`, `-DwarningAsError=true`, `0 sorry`, `0 native_decide`, axioms `{propext, Classical.choice, Quot.sound}`) + 12 zero-float Python/C++17 certificate suites |
+| **One-Command Check** | `./verify.sh` |
+| **Zenodo Archive** | [10.5281/zenodo.24672171](https://doi.org/10.5281/zenodo.24672171) |
+
+---
+
+## For Mathematicians & Referees — Independent Validation
+
+Independent verification, formal-specification audits, and counterexample reports are welcomed.
+
+- **Report issues or counterexamples:** Open a [GitHub Issue](https://github.com/idirectships/alan-lew-conjecture-1-5/issues) or email **Drew Garman** at `dru@drewgarman.dev`.
+- **2027 Lean 4 Preprints Hub:** [idirectships/beaconlight-lean4-preprints-2027](https://github.com/idirectships/beaconlight-lean4-preprints-2027)
+- **Sibling Mathematical Repositories:**
+  - [idirectships/solved-conjectures](https://github.com/idirectships/solved-conjectures) — Archival monorepo across 51 open-problem bundles
+  - [idirectships/spectral-graph-and-simplicial-theorems](https://github.com/idirectships/spectral-graph-and-simplicial-theorems) — Spectral graph, simplicial (including the Lew §7.2 signless disproof), and Steklov theorems
+  - [idirectships/erdos-170-19-610-certified-proofs](https://github.com/idirectships/erdos-170-19-610-certified-proofs) — Open Erdős problems (`#128`, `#170`, `#19`, `#610`)
+  - [idirectships/general-relativity-black-hole-theorems](https://github.com/idirectships/general-relativity-black-hole-theorems) — 15 black-hole theorems in mathematical general relativity
+  - [idirectships/quantum-mub10-ame84-and-borsuk4](https://github.com/idirectships/quantum-mub10-ame84-and-borsuk4) — Discrete geometry (Borsuk $d=4,5,6$), quantum information (`AME(8,4)`, $\mathbb{C}^{10}$ MUBs), and $\mathrm{CAT}(0)$ tensor rank
+
+---
+
 ## License
 
 MIT License (code and formalization); CC BY 4.0 (preprint).
