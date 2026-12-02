@@ -4,7 +4,7 @@
 
 ## Quick Facts
 - Author: Drew Garman <dru@drewgarman.dev>
-- Repository: https://github.com/idirectships/alan-lew-conjecture-1-5
+- Repository: https://github.com/BeaconLight-Research/alan-lew-conjecture-1-5
 - Zenodo DOI: https://doi.org/10.5281/zenodo.24672171
 - MSC2020: 05E45, 05C50, 15A42, 68V20
 - Target Conjecture: S_k(L_{r-1}^+(X)) <= f_r(X) + r*k + binom(k, 2) for finite simplicial complexes X, r >= 2, k >= 1 (Alan Lew, arXiv:2508.04209).
@@ -24,10 +24,10 @@
 - `CITATION.cff`: Machine-readable citation metadata.
 
 ## Related Repositories & Contact
-- 2027 Lean 4 Preprints Hub: https://github.com/idirectships/beaconlight-lean4-preprints-2027
+- 2027 Lean 4 Preprints Hub: https://github.com/BeaconLight-Research/beaconlight-lean4-preprints-2027
 - Solved Conjectures Monorepo: https://github.com/idirectships/solved-conjectures
-- Spectral Graph & Simplicial Theorems (incl. Lew §7.2 signless disproof): https://github.com/idirectships/spectral-graph-and-simplicial-theorems
-- Erdős Certified Proofs (#128, #170, #19, #610): https://github.com/idirectships/erdos-170-19-610-certified-proofs
-- General Relativity Black-Hole Theorems: https://github.com/idirectships/general-relativity-black-hole-theorems
-- Quantum Information & Discrete Geometry: https://github.com/idirectships/quantum-mub10-ame84-and-borsuk4
-- Independent Validation / Peer Review: https://github.com/idirectships/alan-lew-conjecture-1-5/issues or dru@drewgarman.dev
+- Spectral Graph & Simplicial Theorems (incl. Lew §7.2 signless disproof): https://github.com/BeaconLight-Research/spectral-graph-and-simplicial-theorems
+- Erdős Certified Proofs (#128, #170, #19, #610): https://github.com/BeaconLight-Research/erdos-170-19-610-certified-proofs
+- General Relativity Black-Hole Theorems: https://github.com/BeaconLight-Research/general-relativity-black-hole-theorems
+- Quantum Information & Discrete Geometry: https://github.com/BeaconLight-Research/quantum-mub10-ame84-and-borsuk4
+- Independent Validation / Peer Review: https://github.com/BeaconLight-Research/alan-lew-conjecture-1-5/issues or dru@drewgarman.dev
